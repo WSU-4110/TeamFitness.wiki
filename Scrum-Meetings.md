@@ -112,7 +112,7 @@
 
 # Meeting 15: Merging and Prepping for Presentation
 
-* Date: 11/14
+* Date: 11/21
 * Time: 4:00pm - 6:45pm
 * Place: Stem Building
 * Topic: We fixed whatever small issues we had and added small things that we felt would improve the users experience as well as merging everyone's work together. We also talked about what we wanted to show. 
