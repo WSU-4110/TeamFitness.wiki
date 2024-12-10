@@ -11,9 +11,9 @@
 ## Sprint 3
 
 ### High Priority Functions
-- 
--
+- View workouts within workout routine in workout routine detail page
+- Settings page
 
 ### Low Priority Functions
-- 
+- Notifications page
 -
