@@ -1,4 +1,4 @@
-Meeting 1: Initial Presentation
+# Meeting 1: Initial Presentation
 
 * Date: 9/12
 * Time: 4:00pm - 6:45pm
